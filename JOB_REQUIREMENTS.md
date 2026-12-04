@@ -1,9 +1,9 @@
 # Job Requirements — AI/ML Platform Engineer
 
 > **Role**: AI/ML Platform Engineer (Level 30)
-> **Research window**: 2026-08-05 → 2026-11-04 (last 90 days)
-> **Postings analyzed**: 62 distinct postings across 35 employers (3 new postings added this cycle; 2026-11 was another mid-cycle refresh two months after the comprehensive 2026-09 scan)
-> **Last refreshed**: 2026-11-04
+> **Research window**: 2026-09-05 → 2026-12-04 (last 90 days)
+> **Postings analyzed**: 66 distinct postings across 37 employers (4 new postings added this cycle; 2026-12 is another mid-cycle refresh one month after the 2026-11 scan)
+> **Last refreshed**: 2026-12-04
 
 This document captures the recurring requirements observed in current job postings for the **AI/ML Platform Engineer** role, maps them to learning coverage in this repository, and links out to lower-level repositories when a requirement is genuinely owned elsewhere in the role hierarchy.
 
@@ -14,6 +14,8 @@ For raw, machine-readable findings (postings, requirements, evidence, coverage p
 ---
 
 ## Summary of the 2026 Shift
+
+**2026-12 mid-cycle refresh note**: A targeted spot-check of the 2026-11-05 → 2026-12-04 window (one month after the 2026-11 scan) surfaces no material shift. The three standing GenAI-platform gaps (LLM serving runtime integration, LLM Gateway & routing, eval harnesses + agent observability + absorbed MCP/named-agent-framework scope) remain the correct outstanding story and the standing 2026-06 proposal set (`mod-010`, `mod-011`, `mod-012`, `project-06`, `mod-005` KubeRay exercise) remains the correct fix. Four new in-window postings verified this cycle: **Mastercard Lead AI Platform Engineer (MCP & Open Models)** (p063, 2026-11-10) explicitly names *"platform patterns for MCP and open weight models — gateway, identity, access controls, and model-serving infra"* plus *"evaluation tooling, benchmarking, and reproducible evidence for governance reviews"* as headline design surfaces — reinforces all three standing gaps and the MCP sub-signal absorbed into `mod-012`; **Braze Staff ML Engineer, ML Platform** (p064, 2026-11-20) is a classical generalist L30 ML Platform role (Kubernetes, Python, Rails-adjacent services, MLflow, feature stores, CI/CD, multi-region serving) with Ray listed in the headline queueing/orchestration tooling alongside Celery/RabbitMQ/Kafka — reinforces platform fundamentals + the standing `mod-005` KubeRay exercise at a non-AI-lab L30 title; **tem Senior Staff ML Engineer, ML Platform** (p065, 2026-11-09) frames *"evaluation and backtesting tooling for ML models, pricing and trading strategies"* as the role's deliverable — reinforces `mod-012`'s framework-agnostic eval surface (non-GenAI eval still inside scope); **DoorDash Principal Engineer, AI/ML Platform** (p066, 2026-12-01) is the second strong triple-hit JD from DoorDash in two months, naming *"full ML and GenAI stack"*, *"production LLM systems (fine-tuning, evaluation frameworks, guardrails)"*, and *"agentic systems (multi-step reasoning, tool use, memory systems)"* as Principal-scope mandate. No new signal class emerged. Named gateway tooling (LiteLLM, Kong AI Gateway, Envoy AI Gateway) is firming in external discourse as the 2026 default-stack choice but folds into `mod-011` as named-tool integration, not a new module. The **fine-tuning platform / LoRA-adapter-serving** sub-trend firms slightly again (DoorDash p066 now names fine-tuning explicitly alongside serving, consistent with p060's SFT/DPO/LoRA callouts and industry writeups treating LoRA/QLoRA as the 2026 default) but stays under the ≥30% bar at strict generalist L30 ML-Platform titles — absorbed by `mod-010` scope when scaffolded, not a standalone module. RAG-as-platform, voice/streaming inference, and edge/on-device all remain on the Watch List (unchanged). **Empty delta this cycle.** See [`.aicg/curriculum-plan-delta.json`](./.aicg/curriculum-plan-delta.json).
 
 **2026-11 mid-cycle refresh note**: A targeted spot-check of the 2026-10-05 → 2026-11-04 window (two months after the comprehensive 2026-09 scan) surfaces no material shift. The three standing GenAI-platform gaps (LLM serving runtime integration, LLM Gateway & routing, eval harnesses + agent observability + absorbed MCP/named-agent-framework scope) remain the correct outstanding story and the standing 2026-06 proposal set (`mod-010`, `mod-011`, `mod-012`, `project-06`, `mod-005` KubeRay exercise) remains the correct fix. Three new in-window postings verified this cycle: **DoorDash SWE ML Platform Gen AI** (p060, 2026-10-08) — a rare triple-hit JD citing vLLM/SGLang/TensorRT-LLM, LLM Gateway + Agent Gateway + evals infrastructure + guardrails + cost attribution, and fine-tuning (SFT/DPO/LoRA) together as headline responsibilities; **DoorDash SWE Data and AI Platform** (p061, 2026-10-14) — MCP + skills layer + agent frameworks + tool-calling architectures; **Netflix Staff/Principal SWE L6/L7, AI Platform Model Serving** (p062, 2026-10-27) — unified serving layer spanning in-house inference, third-party model hosting, and external LLM providers with cross-provider routing and A/B experimentation. Two faint new sub-signals appeared — an **Agent Gateway** surface distinct from LLM Gateway, and **per-tenant GenAI cost attribution** — but both are single-employer (DoorDash) and best absorbed into the standing `mod-011` scope rather than opening new requirements. The **fine-tuning platform / LoRA-adapter-serving** sub-trend firms slightly (DoorDash p060 now explicitly names SFT/DPO/LoRA alongside serving) but still single-digit employer coverage at strict L30 ML-Platform titles — stays on Watch List, absorbed by `mod-010` scope when scaffolded. Voice/streaming inference and RAG-as-platform remain on the Watch List (unchanged). **Empty delta this cycle.** See [`.aicg/curriculum-plan-delta.json`](./.aicg/curriculum-plan-delta.json).
 
@@ -76,7 +78,9 @@ Multi-tenant platform design, paved-road abstractions, build-vs-buy decisions, A
 - **DoorDash Principal** — *"Define the technical backbone that powers all machine learning and generative AI workloads across DoorDash."* ([posting](https://careersatdoordash.com/jobs/principal-engineer-ai-ml-platform/7669280/))
 - **Samsara** — *"Design, build, and operate Samsara's end-to-end ML platform (training, experimentation, batch/online inference, edge)."* ([posting](https://job-boards.greenhouse.io/samsara/jobs/7721193))
 - **Faire Sr Staff ML Platform Engineer** *(new 2026-10)* — *"Own the technical vision and evolution of the ML platform; set standards and influence org-wide architecture; lead complex cross-functional initiatives."* ([posting](https://job-boards.greenhouse.io/faire/jobs/8731172002))
-- **Netflix Staff/Principal SWE (L6/L7), AI Platform Model Serving** *(new 2026-11)* — *"Re-building a new model serving platform from the ground up that unifies in-house inference infrastructure, third-party model hosting, and external LLM providers."* ([posting](https://explore.jobs.netflix.net/careers/job/790316811164))
+- **Netflix Staff/Principal SWE (L6/L7), AI Platform Model Serving** *(2026-11)* — *"Re-building a new model serving platform from the ground up that unifies in-house inference infrastructure, third-party model hosting, and external LLM providers."* ([posting](https://explore.jobs.netflix.net/careers/job/790316811164))
+- **DoorDash Principal Engineer, AI/ML Platform** *(new 2026-12)* — *"Define the architectural north star for the full ML and GenAI stack and set the long term technical strategy across AI platform teams."* ([posting](https://freehire.me/jobs/principal-engineer-ai-ml-platform-doordash-q6iklcj2))
+- **Braze Staff ML Engineer, ML Platform** *(new 2026-12)* — *"You will own the platform underneath, and you will make deploying, operating, and scaling ML at Braze fast, safe, and efficient."* ([posting](https://freehire.me/jobs/staff-machine-learning-engineer-ml-platform-braze-b3lpvuix))
 
 **Coverage**: [Module 01 — Platform Fundamentals](./lessons/mod-001-platform-fundamentals/) and [Project 01 — Platform Core](./projects/project-01-platform-core/) cover this fully.
 
@@ -141,6 +145,7 @@ DAG-based ML pipelines using Airflow, Kubeflow Pipelines, or Dagster appear in r
 - **Samsara** — *"Distributed computing frameworks (Ray and/or Spark)."* ([posting](https://job-boards.greenhouse.io/samsara/jobs/7721193))
 - **Reddit ML Training Platform** — *"Distributed training (Ray, Kubernetes)."* ([posting](https://job-boards.greenhouse.io/reddit/jobs/7074776))
 - **Afresh Staff** — *"Architect high-throughput distributed inference (Spark, Dask, Ray)."* ([posting](https://job-boards.greenhouse.io/afresh/jobs/5706905004))
+- **Braze Staff ML Engineer, ML Platform** *(new 2026-12)* — Ray listed in the headline queueing/orchestration tooling alongside Celery/RabbitMQ/Kafka at a non-AI-lab generalist L30 title ([posting](https://freehire.me/jobs/staff-machine-learning-engineer-ml-platform-braze-b3lpvuix))
 
 **Coverage**: [Module 05 — Workflow Orchestration](./lessons/mod-005-workflow-orchestration/) and [Project 03 — ML Workflow Orchestration](./projects/project-03-workflow-orchestration/). A **proposed KubeRay exercise** within Module 05 addresses the Ray gap — see [`.aicg/curriculum-plan-delta.json`](./.aicg/curriculum-plan-delta.json).
 
@@ -169,8 +174,10 @@ This is the largest 2026 shift. LLM serving engines (vLLM, SGLang, TensorRT-LLM,
 
 > **Ownership boundary**: kernel-level CUDA optimization, attention math, and inference engine internals belong to the [AI Infrastructure Performance Engineer](https://github.com/ai-infra-curriculum/ai-infra-performance-learning) (Level 35). The ML Platform Engineer integrates these engines *as platform consumers* — choosing serving runtimes, autoscaling them, exposing them via SDK abstractions, and managing capacity. The new module proposal sticks to that boundary.
 
-**Evidence (19 postings including 2 new in 2026-11 window)**:
-- **DoorDash SWE, ML Platform — Gen AI** *(new 2026-11)* — *"Experience with LLM inference engines and serving frameworks (e.g., vLLM, SGLang, TensorRT-LLM) in production."* ([posting](https://job-boards.greenhouse.io/doordashusa/jobs/8264542))
+**Evidence (21 postings including 2 new in 2026-12 window)**:
+- **DoorDash Principal Engineer, AI/ML Platform** *(new 2026-12)* — *"Define the architectural north star for the full ML and GenAI stack… production LLM systems (fine-tuning, evaluation frameworks, guardrails)… high-throughput inference architectures… model serving and cost optimization."* ([posting](https://freehire.me/jobs/principal-engineer-ai-ml-platform-doordash-q6iklcj2))
+- **Mastercard Lead AI Platform Engineer (MCP & Open Models)** *(new 2026-12)* — *"Design and build platform patterns for MCP and open weight models — gateway, identity, access controls, and model-serving infra."* ([posting](https://freehire.me/jobs/lead-ai-platform-engineer-mcp-open-models-mastercard-inc-otimvvpf))
+- **DoorDash SWE, ML Platform — Gen AI** *(2026-11)* — *"Experience with LLM inference engines and serving frameworks (e.g., vLLM, SGLang, TensorRT-LLM) in production."* ([posting](https://job-boards.greenhouse.io/doordashusa/jobs/8264542))
 - **Netflix Staff/Principal SWE (L6/L7), AI Platform Model Serving** *(new 2026-11)* — *"Re-building a new model serving platform from the ground up that unifies in-house inference infrastructure, third-party model hosting, and external LLM providers under a single serving, routing, and experimentation layer."* ([posting](https://explore.jobs.netflix.net/careers/job/790316811164))
 - **Red Hat** — *"Tackle challenges in scalable inference systems and Kubernetes-native deployments via vLLM and LLM-D."* ([posting](https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Principal-Machine-Learning-Engineer--Distributed-vLLM-Inference_R-050962-1))
 - **Together AI Sr Backend Eng, Inference Platform** *(new 2026-09)* — *"Open source inference ecosystem: SGLang, vLLM, or NVIDIA Dynamo (highly valuable)."* ([posting](https://job-boards.greenhouse.io/togetherai/jobs/4835763007))
@@ -207,8 +214,10 @@ This is the largest 2026 shift. LLM serving engines (vLLM, SGLang, TensorRT-LLM,
 
 LLM Gateways are showing up as discrete platform deliverables: a routing layer in front of one or many model providers (internal serving fleets + external APIs) that handles token/rate limits, intelligent failover, prompt/version management, response caching, and cost attribution per team. This was almost never mentioned in the prior research cycle.
 
-**Evidence (14 postings including 2 new in 2026-11 window)**:
-- **DoorDash SWE, ML Platform — Gen AI** *(new 2026-11)* — *"Work on our open-weights serving stack… alongside the LLM Gateway, Agent Gateway, evals infrastructure, guardrails, and cost attribution."* ([posting](https://job-boards.greenhouse.io/doordashusa/jobs/8264542))
+**Evidence (16 postings including 2 new in 2026-12 window)**:
+- **DoorDash Principal Engineer, AI/ML Platform** *(new 2026-12)* — *"Architectural strategy for the full ML and GenAI stack… model serving and cost optimization at scale."* ([posting](https://freehire.me/jobs/principal-engineer-ai-ml-platform-doordash-q6iklcj2))
+- **Mastercard Lead AI Platform Engineer (MCP & Open Models)** *(new 2026-12)* — *"gateway, identity, access controls, and model-serving infra"* as the role's core design surface, paired with MCP and open-weight model deployment ([posting](https://freehire.me/jobs/lead-ai-platform-engineer-mcp-open-models-mastercard-inc-otimvvpf))
+- **DoorDash SWE, ML Platform — Gen AI** *(2026-11)* — *"Work on our open-weights serving stack… alongside the LLM Gateway, Agent Gateway, evals infrastructure, guardrails, and cost attribution."* ([posting](https://job-boards.greenhouse.io/doordashusa/jobs/8264542))
 - **Netflix Staff/Principal SWE (L6/L7), AI Platform Model Serving** *(new 2026-11)* — unified serving + routing + experimentation layer where teams can deploy, route, and A/B test any model ([posting](https://explore.jobs.netflix.net/careers/job/790316811164))
 - **DoorDash SWE, ML Infra – Gen AI** *(new 2026-09)* — LLM Gateway + cost attribution + guardrails as headline scope ([posting](https://jobs.khoslaventures.com/companies/doordash/jobs/83237566-software-engineer-machine-learning-infrastructure-gen-ai))
 - **OpenAI MLE, API Multicloud** *(new 2026-09)* — *"extending OpenAI's API platform into strategic cloud environments"* — intelligent request routing across clouds ([posting](https://jobs.ashbyhq.com/openai/5acf4854-1d42-40ca-bff8-4f6f04cdce68))
@@ -228,6 +237,8 @@ LLM Gateways are showing up as discrete platform deliverables: a routing layer i
 **External resources** (until the module lands):
 - [LiteLLM Proxy](https://docs.litellm.ai/docs/simple_proxy)
 - [Portkey AI Gateway](https://portkey.ai/docs)
+- [Kong AI Gateway](https://docs.konghq.com/gateway/latest/ai-gateway/)
+- [Envoy AI Gateway](https://aigateway.envoyproxy.io/)
 - [Anthropic Prompt Caching](https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching)
 
 ---
@@ -240,10 +251,13 @@ Building evaluation harnesses for LLM-based features, curating eval datasets, de
 
 > **Ownership boundary**: research-quality model evaluation belongs to applied scientists. The ML Platform Engineer builds the *platform* — the data pipeline that scores production traffic, the dashboards showing regression vs. baseline, the SDK consumers call to log a custom eval, the MCP proxy that mediates tool calls, and the gating logic that blocks promotion on red metrics. Named-framework choice (LangGraph vs. LangChain vs. CrewAI) sits with application teams; the platform provides framework-agnostic observability and cost surfaces.
 
-**Evidence (17 postings including 2 new in 2026-11 window)**:
+**Evidence (20 postings including 3 new in 2026-12 window)**:
 
 *Core eval + agent observability:*
-- **DoorDash SWE, ML Platform — Gen AI** *(new 2026-11)* — *"LLM Gateway, Agent Gateway, evals infrastructure, guardrails, and cost attribution"* as headline scope ([posting](https://job-boards.greenhouse.io/doordashusa/jobs/8264542))
+- **DoorDash Principal Engineer, AI/ML Platform** *(new 2026-12)* — *"Production LLM systems (fine-tuning, evaluation frameworks, guardrails)… agentic systems (multi-step reasoning, tool use, memory systems)"* as Principal-scope mandate ([posting](https://freehire.me/jobs/principal-engineer-ai-ml-platform-doordash-q6iklcj2))
+- **Mastercard Lead AI Platform Engineer (MCP & Open Models)** *(new 2026-12)* — *"Evaluation tooling, benchmarking, and reproducible evidence for governance reviews"* alongside MCP infra ([posting](https://freehire.me/jobs/lead-ai-platform-engineer-mcp-open-models-mastercard-inc-otimvvpf))
+- **tem Senior Staff ML Engineer, ML Platform** *(new 2026-12)* — *"Build evaluation and backtesting tooling for ML models, pricing and trading strategies"* — reinforces the framework-agnostic, non-GenAI eval surface inside `mod-012` scope ([posting](https://jobs.ashbyhq.com/tem/e96a753b-1002-411f-aa61-f38540e6b530))
+- **DoorDash SWE, ML Platform — Gen AI** *(2026-11)* — *"LLM Gateway, Agent Gateway, evals infrastructure, guardrails, and cost attribution"* as headline scope ([posting](https://job-boards.greenhouse.io/doordashusa/jobs/8264542))
 - **DoorDash SWE, Data and AI Platform** *(new 2026-11)* — *"Semantic and Knowledge layer along with MCP and skills layer plus the full stack infrastructure"*; *"Experience with MCP, agent frameworks, or tool-calling architectures in production."* ([posting](https://job-boards.greenhouse.io/doordashusa/jobs/8192187))
 - **Netflix Staff MLSE, Aims Platform Systems** *(new 2026-09)* — *"observability, cost, and platform subsystems that support next-generation AI workflows."* ([posting](https://www.showbizjobs.com/jobs/netflix-staff-ml-software-engineer-l6-platform-systems-aims-engineering-in-los-gatos/jid-6k7kq0))
 - **Anthropic ML Infra, Safeguards Research** *(new 2026-09)* — *"Own the training, evaluation, and scoring workflows researchers use, with a focus on cutting the time between an idea and a result."* ([posting](https://job-boards.greenhouse.io/anthropic/jobs/5364804008))
