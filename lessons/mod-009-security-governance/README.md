@@ -223,7 +223,6 @@ line in CI that nothing downstream enforces, a Kyverno policy left
 in `audit` mode and never promoted, model files loaded from an
 unverified source by a job that is running with cluster
 credentials) and the guardrail each one requires.
-<!-- needs-research: confirm current SLSA v1.0 build-track level count and whether the "4 levels" phrasing from the existing lecture should be updated to the v1.0 three-track model; pin to slsa.dev/spec/v1.0/levels before publishing -->
 
 Chapter 03 is the governance chapter — the process layer that sits
 on top of the security primitives and converts them into an
@@ -293,7 +292,6 @@ audit tooling in Exercise 05 extends. Those templates are starting
 points, not answer keys — you are expected to adapt them (changing
 the IdP, policy scope, SBOM format, gate schema, and audit retention
 to match your scenario) rather than copy them.
-<!-- needs-research: confirm final naming / exercise numbering of mod-109, mod-103, mod-106 companions in ai-infra-engineer-solutions and the location of project-4-governance before publishing -->
 
 ### Quiz
 
@@ -531,7 +529,6 @@ exercise, start from the companion and then come back to the
 AuthN / AuthZ / tenancy separation (01), the SLSA L2 defense (03),
 and the governance-gate contract (04), which are the deliverables
 the engineer track does not cover.
-<!-- needs-research: confirm final naming / exercise numbering of mod-109, mod-103, mod-106 companions in ai-infra-engineer-solutions and the location of project-4-governance before publishing -->
 
 ## A Note on Security and Governance Sources
 
@@ -572,7 +569,6 @@ governance gates implemented as server-side invariants, and an
 audit log tamper-evident enough to survive discovery — that lets
 a platform team hold up against a real audit rather than
 reconstructing the story from logs after the fact.
-<!-- needs-research: confirm current SLSA v1.0 stewardship (OpenSSF) and build-track level count before publishing; confirm NIST AI RMF latest-version pointer (1.0 vs. 1.1 drafts) -->
 
 ## Navigation
 
