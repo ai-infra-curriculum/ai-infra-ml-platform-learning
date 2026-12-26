@@ -191,14 +191,13 @@ because catalog work surfaces how often the team's own surface fails
 its own standard.
 
 Several exercises reference companion templates in
-`ai-infra-engineer-solutions`. Specifically, `mod-107 ex-02` covers the
-Click-based CLI implementation that backs Exercise 02, and `mod-107 ex-04`
-has the error-message audit worked against a real SDK that backs
-Exercise 04. Those templates are starting points, not answer keys —
+`ai-infra-engineer-solutions`, where the engineer track publishes a
+Click-based CLI implementation that backs Exercise 02 and an
+error-message audit worked against a real SDK that backs Exercise 04.
+Those templates are starting points, not answer keys —
 you are expected to adapt them (changing the API surface, error
 catalog, and output formats to match your scenario) rather than copy
 them.
-<!-- needs-research: confirm final naming / exercise numbering of mod-107 companion in ai-infra-engineer-solutions before publishing -->
 
 ### Quiz
 
@@ -363,24 +362,24 @@ CLI design principles port but the implementation idioms do not.
 
 This module lives in the ML Platform curriculum, which is the *design
 and operations* track. Several exercises reference companion
-implementations in `ai-infra-engineer-solutions` — specifically
-`mod-107 ex-02` for the Click-based CLI implementation and
-`mod-107 ex-04` for the error-message audit against a worked SDK.
+implementations in `ai-infra-engineer-solutions` — the Click-based
+CLI implementation for Exercise 02 and the error-message audit against
+a worked SDK for Exercise 04.
 Those are the hands-on engineer-track templates; this module leans on
 them rather than reproducing them. If you want a deeper implementation
 pass on any exercise, start from the companion and then come back to
 the customer-discovery synthesis (01), the tutorial write-up (03), and
 the NPS survey design (05), which are the deliverables the engineer
 track does not cover.
-<!-- needs-research: confirm final naming / exercise numbering of mod-107 companion in ai-infra-engineer-solutions before publishing -->
 
 ## A Note on Platform-as-Product Sources
 
 The platform-as-product framing used in this module traces back to
 [Team Topologies](https://teamtopologies.com/) (Skelton & Pais, 2019)
-and the operating patterns in [Camille Fournier's *Platform
-Engineering: A Guide for Technical, Product, and People
-Leaders*](https://www.oreilly.com/library/view/platform-engineering/9781098153632/).
+and the operating patterns in [Camille Fournier and Ian Nowland's
+*Platform Engineering: A Guide for Technical, Product, and People
+Leaders*](https://www.oreilly.com/library/view/platform-engineering/9781098153632/)
+(O'Reilly, 2024).
 The documentation framework is [Diátaxis](https://diataxis.fr/) (Daniele
 Procida), which has become the de facto structural vocabulary across the
 Python documentation ecosystem. The CLI-design principles draw on
@@ -391,7 +390,6 @@ This module teaches the engineering pattern — product discipline
 applied to an internal user population, with measurable feedback loops
 — that lets a platform team sustain adoption rather than relying on
 mandate.
-<!-- needs-research: confirm Camille Fournier's "Platform Engineering" publication year + ISBN before citing to learners -->
 
 ## Navigation
 
