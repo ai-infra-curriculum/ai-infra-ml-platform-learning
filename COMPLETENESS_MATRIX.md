@@ -2,7 +2,7 @@
 
 AI Infrastructure Curriculum · Level 30 · [learning](https://github.com/ai-infra-curriculum/ai-infra-ml-platform-learning) · [solutions](https://github.com/ai-infra-curriculum/ai-infra-ml-platform-solutions)
 
-_Generated 2026-11-08 by `aicg org completeness`._
+_Generated 2026-12-27 by `aicg org completeness`._
 
 **Overall: 100%**
 
@@ -21,9 +21,9 @@ _Generated 2026-11-08 by `aicg org completeness`._
 | `mod-004-feature-store` | ✅ Complete | 4,647 | 3 | 5 | — | 5/5 |
 | `mod-005-workflow-orchestration` | ✅ Complete | 4,527 | 3 | 5 | — | 5/5 |
 | `mod-006-model-management` | ✅ Complete | 4,898 | 3 | 5 | — | 5/5 |
-| `mod-007-developer-experience` | ✅ Complete | 5,142 | 3 | 5 | — | 5/5 |
+| `mod-007-developer-experience` | ✅ Complete | 5,096 | 3 | 5 | — | 5/5 |
 | `mod-008-observability` | ✅ Complete | 5,417 | 3 | 5 | — | 5/5 |
-| `mod-009-security-governance` | ✅ Complete | 6,526 | 3 | 5 | — | 5/5 |
+| `mod-009-security-governance` | ✅ Complete | 6,422 | 3 | 5 | — | 5/5 |
 
 ## How this is calculated
 
