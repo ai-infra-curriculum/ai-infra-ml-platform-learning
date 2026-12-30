@@ -417,13 +417,14 @@ and [USE method (Utilization, Saturation, Errors)](https://www.brendangregg.com/
 dashboard patterns, extended with the correctness and cost rows that
 are specifically-ML concerns. The PSI threshold convention (0.1 as
 "small shift," 0.25 as "significant shift") traces back to credit-
-scoring literature where PSI originated and is restated in the
+scoring literature where PSI originated — the canonical statement is
+Naeem Siddiqi, *Credit Risk Scorecards: Developing and Implementing
+Intelligent Credit Scoring* (Wiley, 2006) — and is restated in the
 [Evidently documentation](https://docs.evidentlyai.com/).
 This module teaches the engineering pattern — ML-specific signals
 plus Google SRE discipline plus per-model cost attribution — that lets
 a platform team run a model-serving fleet whose incidents are
 diagnosable from the dashboard rather than from tribal knowledge.
-<!-- needs-research: confirm PSI threshold convention (0.1 / 0.25) origin and primary citation before presenting it as canonical -->
 
 ## A Note on Platform / Engineer Split
 
